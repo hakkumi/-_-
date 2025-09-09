@@ -1,0 +1,233 @@
+--***************************************************************************
+--                       Целые типы данных в T-SQL
+--***************************************************************************
+
+-------------------------------------- Bit ----------------------------------
+
+-- Целое без знака - Bit. Диапазон значений (0 или 1). 
+-- При попытке присвоения значения отличного от 0 и 1, 
+-- это значение будет неявно преобразовано в 1.
+
+PRINT 'Bit';
+
+DECLARE @bit1 Bit = 0; 
+PRINT @bit1;
+
+DECLARE @bit2 Bit = 1; 
+PRINT @bit2;
+
+DECLARE @bit3 Bit = 2; 
+PRINT @bit3;
+
+DECLARE @bit4 Bit = 3; 
+PRINT @bit4;
+
+DECLARE @bit5 Bit = 4; 
+PRINT @bit5;
+
+
+------------------------------------- TinyInt -------------------------------
+
+-- Целое без знака TinyInt. Диапазон значений от 0 до 255.
+
+PRINT 'TinyInt';
+
+DECLARE @tinyint1 TinyInt = 0;
+PRINT @tinyint1;  
+DECLARE @tinyint2 TinyInt = 1;
+PRINT @tinyint2;
+DECLARE @tinyint3 TinyInt = 2;
+PRINT @tinyint3;
+DECLARE @tinyint4 TinyInt = 3;
+PRINT @tinyint4;
+DECLARE @tinyint5 TinyInt = 4;
+PRINT @tinyint5;
+----------------------------------- SmallInt --------------------------------
+
+-- Целое со знаком SmallInt. Диапазон значений от -32 768 до 32 767.
+
+PRINT 'SmallInt';
+
+DECLARE @smallint1 SmallInt = 32767;
+PRINT @smallint1;
+DECLARE @smallint2 SmallInt = 32767;
+PRINT @smallint2;
+
+DECLARE @smallint3 SmallInt = 32767;
+PRINT @smallint3;
+
+DECLARE @smallint4 SmallInt = 32767;
+PRINT @smallint4;
+
+DECLARE @smallint5 SmallInt = 32767;
+PRINT @smallint5;
+
+
+
+ -------------------------------------- Int ----------------------------------
+ 
+ -- Целое со знаком Int. Диапазон значений от -2 147 483 648 до 2 147 483 647.
+ 
+PRINT 'Int'
+
+DECLARE @int1 Int = 2147483647;
+PRINT @int1;
+DECLARE @int2 Int = 2147483647;
+PRINT @int2;
+DECLARE @int3 Int = 2147483647;
+PRINT @int3;
+DECLARE @int4 Int = 2147483647;
+PRINT @int4;
+DECLARE @int5 Int = 2147483647;
+PRINT @int5;
+
+
+------------------------------------ BigInt ----------------------------------
+
+-- Целое со знаком BigInt. Диапазон значений от -(2^63) до 2^63-1.
+
+PRINT 'Bigint';
+
+DECLARE @bigint1 Bigint = 9223372036854775807;
+PRINT @bigint1;
+DECLARE @bigint2 Bigint = 9223372036854775807;
+PRINT @bigint2;
+DECLARE @bigint3 Bigint = 9223372036854775807;
+PRINT @bigint3;
+DECLARE @bigint4 Bigint = 9223372036854775807;
+PRINT @bigint4;
+DECLARE @bigint5 Bigint = 9223372036854775807;
+PRINT @bigint5;
+
+------------------------------------------------------------------------------
+PRINT 'Float'
+
+DECLARE @float1 float(24) = 1214782.123;		
+PRINT @float1;
+
+DECLARE @float2 float(24) = 1214782.123;		
+PRINT @float2;
+
+DECLARE @float3 float(24) = 1214782.123;		
+PRINT @float3;
+
+DECLARE @float4 float(24) = 1214782.123;		
+PRINT @float4;
+
+DECLARE @float5 float(24) = 1214782.123;		
+PRINT @float5;
+
+------------------------------------------------------------------------------
+PRINT 'Decimal / Numeric'
+
+DECLARE @decimal1 Decimal(5, 3);   -- p = 5, s = 3( не больше p-1)
+PRINT @decimal1;
+
+DECLARE @decimal2 Decimal(5, 3);   -- p = 5, s = 3( не больше p-1)
+PRINT @decimal2;
+
+DECLARE @decimal3 Decimal(5, 3);   -- p = 5, s = 3( не больше p-1)
+PRINT @decimal3;
+
+DECLARE @decimal4 Decimal(5, 3);   -- p = 5, s = 3( не больше p-1)
+PRINT @decimal4;
+
+DECLARE @decimal5 Decimal(5, 3);   -- p = 5, s = 3( не больше p-1)
+PRINT @decimal5;
+---------------------------------------------------------------------------------
+PRINT 'SmallMoney';
+
+DECLARE @smoney1 SmallMoney = 214748.3647;
+PRINT @smoney1;
+DECLARE @smoney2 SmallMoney = 214748.3647;
+PRINT @smoney2;
+
+DECLARE @smoney3 SmallMoney = 214748.3647;
+PRINT @smoney3;
+
+DECLARE @smoney4 SmallMoney = 214748.3647;
+PRINT @smoney4;
+
+DECLARE @smoney5 SmallMoney = 214748.3647;
+PRINT @smoney5;
+----------------------------------------------------------------------------------
+PRINT 'Money';
+
+DECLARE @money1 Money = 1.4234;
+PRINT @money1;
+
+DECLARE @money2 Money = 1.4234;
+PRINT @money2;
+
+DECLARE @money3 Money = 1.4234;
+PRINT @money3;
+
+DECLARE @money4 Money = 1.4234;
+PRINT @money4;
+
+DECLARE @money5 Money = 1.4234;
+PRINT @money5;
+------------------------------------------------------------------------------------
+PRINT 'Char'
+
+DECLARE @char1 char(5)= 'Hello';
+PRINT @char1;
+
+DECLARE @char2 char(5)= 'Hello';
+PRINT @char2;
+
+DECLARE @char3 char(5)= 'Hello';
+PRINT @char3;
+
+DECLARE @char4 char(5)= 'Hello';
+PRINT @char4;
+
+DECLARE @char5 char(5)= 'Hello';
+PRINT @char5;
+---------------------------------------------------------------------------------------
+PRINT 'VarChar'
+
+DECLARE @vchar1 varchar(max)='Hello'; -- разрешено записывать 2^31  символов.
+PRINT @vchar1;
+
+DECLARE @vchar2 varchar(max)='Hello'; -- разрешено записывать 2^31  символов.
+PRINT @vchar2;
+
+DECLARE @vchar3 varchar(max)='Hello'; -- разрешено записывать 2^31  символов.
+PRINT @vchar3;
+
+DECLARE @vchar4 varchar(max)='Hello'; -- разрешено записывать 2^31  символов.
+PRINT @vchar4;
+
+DECLARE @vchar5 varchar(max)='Hello'; -- разрешено записывать 2^31  символов.
+PRINT @vchar5;
+-----------------------------------------------------------------------------------------------
+PRINT 'NChar'
+
+DECLARE @Nchar1 Nchar(7) = 'Привет!';
+PRINT @Nchar1;
+DECLARE @Nchar2 Nchar(7) = 'Привет!';
+PRINT @Nchar2;
+DECLARE @Nchar3 Nchar(7) = 'Привет!';
+PRINT @Nchar3;
+DECLARE @Nchar4 Nchar(7) = 'Привет!';
+PRINT @Nchar4;
+DECLARE @Nchar5 Nchar(7) = 'Привет!';
+PRINT @Nchar5;
+------------------------------------------------------------------------------------------------
+PRINT 'NvarChar'
+
+DECLARE @NvarChar1 NvarChar(max) = 'Привет Мир!';
+PRINT @NvarChar1;
+
+DECLARE @NvarChar2 NvarChar(max) = 'Привет Мир!';
+PRINT @NvarChar2;
+
+DECLARE @NvarChar3 NvarChar(max) = 'Привет Мир!';
+PRINT @NvarChar3;
+
+DECLARE @NvarChar4 NvarChar(max) = 'Привет Мир!';
+PRINT @NvarChar4;
+
+DECLARE @NvarChar5 NvarChar(max) = 'Привет Мир!';
+PRINT @NvarChar5;
